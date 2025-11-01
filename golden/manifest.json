@@ -1,0 +1,16 @@
+{
+  "name": "Gemini Combined",
+  "version": "1.0",
+  "description": "Combines Gemini on-device alt-texter and summarization features",
+  "manifest_version": 3,
+  "permissions": [
+    "storage",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
